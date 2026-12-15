@@ -354,7 +354,7 @@
             },
             "properties": {
                 "hardwareProfile": {
-                    "vmSize": "Standard_D4ls_v5"
+                    "vmSize": "Standard_D2s_v6"
                 },
                 "additionalCapabilities": {
                     "hibernationEnabled": false
